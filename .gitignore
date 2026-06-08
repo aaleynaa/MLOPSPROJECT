@@ -1,0 +1,7 @@
+.venv/
+artifacts/
+outputs/
+mlops_project/
+mlflow.db
+__pycache__/
+*.pyc
